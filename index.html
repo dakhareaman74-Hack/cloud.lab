@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CloudLab educational cloud security console simulator">
+  <title>CloudLab – Cloud Security Teaching Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top">
+    <div class="brand">cloud<span>lab</span></div>
+    <span class="sim">EDUCATIONAL SIMULATION</span>
+    <input id="globalSearch" class="search" placeholder="Search services and resources..." aria-label="Search services">
+    <span>ap-south-1 ▾</span><span>👤 Student</span>
+  </div>
+  <div class="disclaimer">⚠ SIMULATION MODE — All changes are local demonstrations. No real AWS resources, accounts or charges are involved.</div>
+  <div class="shell">
+    <aside class="side">
+      <small>CONSOLE MENU</small>
+      <button class="nav active" data-page="home">⌂ Overview</button>
+      <small>COMPUTE</small><button class="nav" data-page="ec2">▣ EC2</button>
+      <small>STORAGE</small><button class="nav" data-page="s3">▤ S3</button>
+      <small>SECURITY</small><button class="nav" data-page="iam">♙ IAM</button>
+      <button class="nav" data-page="vpc">◎ VPC</button>
+      <button class="nav" data-page="sg">⬡ Security Groups</button>
+      <small>MONITORING</small><button class="nav" data-page="cw">◷ CloudWatch</button>
+      <button class="nav" data-page="ct">≋ CloudTrail</button>
+      <button class="nav" data-page="gd">◆ Threat Detection</button>
+      <div class="account">Training account<br><b>student-lab</b><br>Region: Mumbai</div>
+    </aside>
+    <main class="main">
+      <div id="pageContent" aria-live="polite"></div>
+      <div id="toast" class="toast" role="status"></div>
+      <footer>CloudLab Teaching Simulator • Inspired by cloud management console workflows • Not affiliated with or operated by Amazon Web Services.</footer>
+    </main>
+  </div>
+  <div id="modal" class="modal hidden"><div class="modalbox">
+    <div class="modalhead"><b id="modalTitle">Create resource</b><button class="btn" id="modalClose">✕</button></div>
+    <div id="modalBody"></div>
+  </div></div>
+  <script src="app.js"></script>
+</body>
+</html>
